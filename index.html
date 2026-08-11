@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akriti Kushwaha | Ecology & Environment Portfolio</title>
+  <meta name="description" content="Portfolio of Akriti Kushwaha — Ecology & Environmental Studies researcher with interests in GIS, biodiversity, climate change and sustainable development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="leafCanvas" aria-hidden="true"></canvas>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#home"><span class="brand-mark">AK</span><span>Akriti Kushwaha</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="sound-btn" id="soundBtn" aria-pressed="false" title="Toggle nature ambience">🌿 <span>Nature sound</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">ECOLOGY • GIS • SUSTAINABILITY</p>
+          <h1>Researching nature.<br><span>Mapping change.</span></h1>
+          <p class="lead">I’m Akriti Kushwaha, an Ecology & Environmental Studies postgraduate working at the intersection of spatial analysis, biodiversity, rural energy transitions and sustainable development.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#research">Explore my research</a>
+            <a class="btn ghost" href="#contact">Let’s connect</a>
+          </div>
+          <div class="mini-stats">
+            <div><strong>8.59</strong><span>M.Sc. CGPA</span></div>
+            <div><strong>8.46</strong><span>B.Sc. CGPA</span></div>
+            <div><strong>2025</strong><span>Research Fellow</span></div>
+          </div>
+        </div>
+
+        <div class="eco-orbit reveal" aria-label="Research themes">
+          <div class="planet core">AK</div>
+          <div class="orbit orbit-1"><span>GIS</span></div>
+          <div class="orbit orbit-2"><span>Climate</span></div>
+          <div class="orbit orbit-3"><span>Biodiversity</span></div>
+          <div class="orbit orbit-4"><span>Energy</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">Scroll to explore ↓</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Science grounded in people and ecosystems</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card reveal">
+          <p class="big-copy">Ecology and Environmental Studies researcher experienced in GIS-based spatial analysis, environmental sustainability research, quantitative modelling and ecological data interpretation.</p>
+          <p>I work with environmental and socioeconomic datasets to understand regional patterns and real-world sustainability challenges, with particular interest in tropical ecology, climate change, biodiversity conservation, remote sensing and ecosystem monitoring.</p>
+        </article>
+        <div class="focus-card reveal">
+          <p class="card-kicker">Current academic path</p>
+          <h3>M.Sc. Ecology & Environment Studies</h3>
+          <p>Nalanda University • 2024–2026</p>
+          <hr>
+          <h3>B.Sc. Agriculture</h3>
+          <p>University of Lucknow • 2020–2024</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section forest-section" id="research">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">RESEARCH</p>
+          <h2>Questions that connect environment, data and society</h2>
+        </div>
+
+        <div class="research-feature reveal">
+          <div>
+            <p class="card-kicker">Master’s Dissertation • 2025–2026</p>
+            <h3>Fuel Stacking and LPG Supply Chain Reliability in Rural India</h3>
+            <p>Using NSSO, IHDS and PPAC datasets, ArcGIS-based spatial analysis, and statistical/econometric methods to investigate household energy-use patterns, supply reliability and environmental sustainability challenges in rural India.</p>
+            <div class="tag-row">
+              <span>ArcGIS</span><span>Spatial Analysis</span><span>Energy Transition</span><span>Socioeconomic Data</span>
+            </div>
+          </div>
+          <div class="map-art" aria-hidden="true">
+            <div class="terrain t1"></div><div class="terrain t2"></div><div class="terrain t3"></div>
+            <span class="map-dot d1"></span><span class="map-dot d2"></span><span class="map-dot d3"></span><span class="map-dot d4"></span>
+          </div>
+        </div>
+
+        <div class="interest-grid">
+          <article class="interest-card reveal"><span>01</span><h3>Tropical Forest Ecology</h3><p>Understanding ecological patterns, resilience and biodiversity in tropical ecosystems.</p></article>
+          <article class="interest-card reveal"><span>02</span><h3>Climate Change Ecology</h3><p>Studying environmental responses, vulnerabilities and adaptation in a changing climate.</p></article>
+          <article class="interest-card reveal"><span>03</span><h3>Remote Sensing & GIS</h3><p>Using spatial data and mapping to reveal patterns across landscapes and communities.</p></article>
+          <article class="interest-card reveal"><span>04</span><h3>Human–Environment Interactions</h3><p>Exploring how livelihoods, energy choices and policy shape environmental outcomes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-head reveal">
+        <p class="eyebrow">SKILLS</p>
+        <h2>Tools for environmental research</h2>
+      </div>
+      <div class="skill-garden">
+        <div class="skill-card reveal"><div class="skill-icon">🗺️</div><h3>GIS & Remote Sensing</h3><p>ArcGIS • SNAP • Google Earth Pro</p><div class="meter"><span style="--w:92%"></span></div></div>
+        <div class="skill-card reveal"><div class="skill-icon">📊</div><h3>Data Analysis</h3><p>MS Excel • Python • Pandas • Matplotlib</p><div class="meter"><span style="--w:84%"></span></div></div>
+        <div class="skill-card reveal"><div class="skill-icon">🌱</div><h3>Environmental Research</h3><p>Field surveys • Data collection • Questionnaire design</p><div class="meter"><span style="--w:90%"></span></div></div>
+        <div class="skill-card reveal"><div class="skill-icon">🧭</div><h3>Mapping & Spatial Analysis</h3><p>Thematic maps • Regional trend interpretation</p><div class="meter"><span style="--w:88%"></span></div></div>
+        <div class="skill-card reveal"><div class="skill-icon">✍️</div><h3>Research Communication</h3><p>Report writing • Documentation • Team collaboration</p><div class="meter"><span style="--w:86%"></span></div></div>
+        <div class="skill-card reveal"><div class="skill-icon">🌾</div><h3>Agriculture</h3><p>Crop management • Sustainable practices • Quality control</p><div class="meter"><span style="--w:82%"></span></div></div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">EXPERIENCE</p>
+          <h2>Field, lab and research experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="time-dot"></div><p class="card-kicker">June–July 2025</p><h3>Science Academies Summer Research Fellowship Programme</h3><p>Research fellow under Prof. Asha Chandola Saklani. Developed an Academic Performance Dashboard and applied Python and Excel for analysis, visualization and data management.</p></article>
+          <article class="timeline-item reveal"><div class="time-dot"></div><p class="card-kicker">January 2024</p><h3>Lucknow Producers Cooperative Milk Union Ltd.</h3><p>Quality Control and Product Testing intern. Conducted dairy product quality assessment and standard lab testing while gaining experience in food safety protocols and quality assurance.</p></article>
+          <article class="timeline-item reveal"><div class="time-dot"></div><p class="card-kicker">Training</p><h3>State Mushroom Laboratory, Aliganj</h3><p>Completed a 6-day training programme in mushroom cultivation, hygiene practices and marketing.</p></article>
+          <article class="timeline-item reveal"><div class="time-dot"></div><p class="card-kicker">Training</p><h3>Department of Horticulture and Food Processing</h3><p>Completed 15-day training in fruit and vegetable processing, preservation, value addition and small-scale food processing.</p></article>
+          <article class="timeline-item reveal"><div class="time-dot"></div><p class="card-kicker">Fieldwork</p><h3>Rural Agricultural Work Experience (RAWE)</h3><p>Conducted field surveys in Amethia Salempur, interacted with farmers, and observed agricultural practices.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head reveal">
+        <p class="eyebrow">ACADEMIC ACTIVITIES</p>
+        <h2>Learning beyond the classroom</h2>
+      </div>
+      <div class="badge-cloud reveal">
+        <span>Science Academies Summer Research Fellowship</span>
+        <span>Asia Nature Challenge 2024 • Citizen Scientist</span>
+        <span>Campus Phenology Network • Contributor</span>
+        <span>Freedom Employability Academy</span>
+        <span>International Conference Volunteer • Girmitiya Identity</span>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Open to research, fieldwork and sustainability opportunities.</h2>
+          <p>Based in Uttar Pradesh, India.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:sk5049967@gmail.com" class="btn primary">Email Akriti</a>
+          <a href="tel:+918177086526" class="btn ghost">Call</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Akriti Kushwaha</p>
+      <p>Designed with an environment-inspired interface 🌿</p>
+    </div>
+  </footer>
+
+  <div class="sound-hint" id="soundHint">Tap “Nature sound” for soft forest ambience.</div>
+  <script src="script.js"></script>
+</body>
+</html>
